@@ -11,7 +11,7 @@ These pages summarize user-visible changes and review scope by version. Detailed
 
 ## Versions
 
-v0.12 adds the bilingual 6f educational demo and learning notes. v0.11 is a numerical study, not a deployment of new layout-demo options.
+v0.12.1 tunes reference selection and calibration consistency in the live layout-analysis service. v0.12 adds the bilingual 6f educational demo and learning notes. v0.11 is a numerical study, not a deployment of new layout-demo options.
 
 | Version | Main focus |
 | --- | --- |
@@ -28,6 +28,7 @@ v0.12 adds the bilingual 6f educational demo and learning notes. v0.11 is a nume
 | [v0.10]({{ '/release-notes/v0.10/' | relative_url }}) | Layout-review presentation |
 | [v0.11]({{ '/release-notes/v0.11/' | relative_url }}) | Numerical-accuracy study summary |
 | [v0.12]({{ '/release-notes/v0.12/' | relative_url }}) | Bilingual 6f educational demo and learning notes |
+| [v0.12.1]({{ '/release-notes/v0.12.1/' | relative_url }}) | Layout-calibration reference selection and consistency |
 
 ## Reading guide
 
