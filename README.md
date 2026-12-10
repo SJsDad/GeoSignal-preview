@@ -31,8 +31,11 @@ material. It is separate from the private layout-analysis engine.
 
 This repository presents features, representative results, basic optical
 principles, paper explanations, limitations and user-visible change summaries.
-For release notes, describe what changed for users. If a benchmark helps,
-give one representative outcome and say where it was measured.
+For release notes, name the established method, explain the engineering
+decision it supported, and give evidence from that release. For numerical
+claims, identify the reference and workload, including whether the result
+covers a local research run or the hosted service. Distinguish a method
+evaluated in an experiment from one adopted in a preset.
 Layout-engine architecture, calibration/tuning, optimization details, detailed
 benchmark artifacts and reproduction procedures are maintained privately.
 Public summaries do not establish calibrated wafer accuracy, universal numerical
