@@ -11,6 +11,8 @@ These pages summarize user-visible changes and review scope by version. Detailed
 
 ## Versions
 
+[v0.14.1]({{ '/release-notes/v0.14.1/' | relative_url }}) selects a local Hopkins/SOCS preset and compares its speed and numerical accuracy with Abbe on TT04 PWM.
+
 v0.13 reorganized and optimized the analysis pipeline and brought the evaluated imaging and calibration methods together in the Render service. v0.12.3 reports a matched comparison of Cell Area source sampling. v0.12.2 summarizes the Manhattan Exact Area rasterization benchmark. v0.12.1 tunes reference selection and calibration consistency in the live layout-analysis service. v0.12 adds the bilingual 6f educational demo and learning notes.
 
 | Version | Main focus |
@@ -32,6 +34,7 @@ v0.13 reorganized and optimized the analysis pipeline and brought the evaluated 
 | [v0.12.2]({{ '/release-notes/v0.12.2/' | relative_url }}) | Manhattan mask preparation and accuracy |
 | [v0.12.3]({{ '/release-notes/v0.12.3/' | relative_url }}) | Radial Projection and Centroid source sampling |
 | [v0.13]({{ '/release-notes/v0.13/' | relative_url }}) | Pipeline cleanup, runtime optimization and Render integration |
+| [v0.14.1]({{ '/release-notes/v0.14.1/' | relative_url }}) | Local optical imaging speed, CD accuracy and process-window agreement |
 
 ## Reading guide
 
